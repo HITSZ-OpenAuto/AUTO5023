@@ -8,7 +8,7 @@ description = """
 """
 
 [[sections]]
-title = "教材"
+title = "教材和参考书"
 
 [[sections.items]]
 content = """
