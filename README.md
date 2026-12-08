@@ -5,10 +5,10 @@
 
 课程名称为“凸优化与最优控制”，其中用于讲解凸优化的课时占了约四分之三，尽管李衍杰老师每年都想要给“最优控制”多分配些课时。
 
-## 教材
-<!-- TOML-SECTION: title="教材" -->
+## 教材和参考书
+<!-- TOML-SECTION: title="教材和参考书" -->
 
-<!-- TOML-ITEM: id="item-教材-1" -->
+<!-- TOML-ITEM: id="item-教材和参考书-1" -->
 
 凸优化部分的参考教材是 *Convex Optimization*, [Stephen Boyd](http://www.stanford.edu/~boyd/) & [Lieven Vandenberghe](http://www.ee.ucla.edu/~vandenbe/)。课上所使用的课件截取自配套课件（可从教材[官网](https://web.stanford.edu/~boyd/cvxbook/)下载）。
 
